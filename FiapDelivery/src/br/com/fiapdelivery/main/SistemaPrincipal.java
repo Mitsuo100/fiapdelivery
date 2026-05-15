@@ -1,0 +1,22 @@
+package br.com.fiapride.main;
+
+import br.com.fiapride.model.*;
+
+public class SistemaPrincipal {
+
+    public static void main(String[] args) {
+
+        Veiculo veiculo = new Caminhao(500.0);
+
+        Pacote pacote = new Pacote("BR999", 20.5, "Pendente");
+
+        boolean atualizado = pacote.atualizarStatus("Em transporte");
+
+        System.out.println("Status atualizado: " + atualizado);
+        System.out.println("Novo status: " + pacote.getStatus());
+
+        Rota rota = new Rota(pacote, veiculo);
+
+        rota.iniciarEntrega();
+    }
+}

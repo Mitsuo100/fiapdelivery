@@ -1,0 +1,13 @@
+package br.com.fiapride.model;
+
+public abstract class Veiculo {
+    private double capacidade;
+
+    public Veiculo(double capacidade) {
+        this.capacidade = capacidade;
+    }
+
+    public double getCapacidade() {
+        return capacidade;
+    }
+}
