@@ -15,6 +15,10 @@ public class SistemaPrincipal {
         System.out.println("Status atualizado: " + atualizado);
         System.out.println("Novo status: " + pacote.getStatus());
 
+        pacote.setPeso(25.0);
+
+        System.out.println("Peso atualizado: " + pacote.getPeso());
+
         Rota rota = new Rota(pacote, veiculo);
 
         rota.iniciarEntrega();
