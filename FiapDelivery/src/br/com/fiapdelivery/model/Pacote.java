@@ -1,4 +1,4 @@
-package br.com.fiapride.model;
+package br.com.fiapdelivery.model;
 
 public class Pacote implements Rastreavel {
 

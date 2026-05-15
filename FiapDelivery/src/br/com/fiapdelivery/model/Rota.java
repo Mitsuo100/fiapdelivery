@@ -1,4 +1,4 @@
-package br.com.fiapride.model;
+package br.com.fiapdelivery.model;
 
 public class Rota {
 
@@ -11,8 +11,15 @@ public class Rota {
     }
 
     public void iniciarEntrega() {
-        System.out.println("Levando pacote " + pacote.getCodigo() +
-                " (" + pacote.getPeso() + "kg) no veículo com capacidade de "
-                + veiculo.getCapacidade() + "kg");
+
+        System.out.println(
+                "Levando pacote " +
+                        pacote.getCodigo() +
+                        " (" +
+                        pacote.getPeso() +
+                        "kg) no veículo com capacidade de " +
+                        veiculo.getCapacidade() +
+                        "kg"
+        );
     }
 }

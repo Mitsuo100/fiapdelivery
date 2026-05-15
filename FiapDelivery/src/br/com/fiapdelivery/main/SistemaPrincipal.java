@@ -1,6 +1,6 @@
-package br.com.fiapride.main;
+package br.com.fiapdelivery.main;
 
-import br.com.fiapride.model.*;
+import br.com.fiapdelivery.model.*;
 
 public class SistemaPrincipal {
 

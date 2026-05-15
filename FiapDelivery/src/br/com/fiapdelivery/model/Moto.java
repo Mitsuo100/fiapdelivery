@@ -1,4 +1,4 @@
-package br.com.fiapride.model;
+package br.com.fiapdelivery.model;
 
 public class Moto extends Veiculo {
 
@@ -17,5 +17,4 @@ public class Moto extends Veiculo {
     public void exibirTipo() {
         System.out.println("Entrega realizada com Moto");
     }
-}
 }
