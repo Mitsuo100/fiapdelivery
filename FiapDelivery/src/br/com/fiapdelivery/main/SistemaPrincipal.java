@@ -10,6 +10,8 @@ public class SistemaPrincipal {
 
         Pacote pacote = new Pacote("BR999", 20.5, "Pendente");
 
+        Pacote pacotePadrao = new Pacote();
+
         boolean atualizado = pacote.atualizarStatus("Em transporte");
 
         System.out.println("Status atualizado: " + atualizado);
@@ -18,6 +20,8 @@ public class SistemaPrincipal {
         pacote.setPeso(25.0);
 
         System.out.println("Peso atualizado: " + pacote.getPeso());
+
+        System.out.println("Pacote padrão: " + pacotePadrao.getCodigo());
 
         Rota rota = new Rota(pacote, veiculo);
 

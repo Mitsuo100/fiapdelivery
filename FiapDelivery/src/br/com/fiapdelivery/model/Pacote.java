@@ -6,6 +6,10 @@ public class Pacote {
     private double peso;
     private String status;
 
+    public Pacote() {
+        this("SEM_CODIGO", 0.0, "Pendente");
+    }
+
     public Pacote(String codigo, double peso, String status) {
         this.codigo = codigo;
         this.peso = peso;
