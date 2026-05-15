@@ -1,6 +1,7 @@
 package br.com.fiapride.model;
 
 public abstract class Veiculo {
+
     private double capacidade;
 
     public Veiculo(double capacidade) {
@@ -10,4 +11,6 @@ public abstract class Veiculo {
     public double getCapacidade() {
         return capacidade;
     }
+
+    public abstract void exibirTipo();
 }

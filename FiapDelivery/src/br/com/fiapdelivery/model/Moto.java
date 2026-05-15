@@ -12,4 +12,10 @@ public class Moto extends Veiculo {
     public boolean isBau() {
         return bau;
     }
+
+    @Override
+    public void exibirTipo() {
+        System.out.println("Entrega realizada com Moto");
+    }
+}
 }

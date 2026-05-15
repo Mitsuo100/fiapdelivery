@@ -23,6 +23,8 @@ public class SistemaPrincipal {
 
         System.out.println("Pacote padrão: " + pacotePadrao.getCodigo());
 
+        veiculo.exibirTipo();
+
         Rota rota = new Rota(pacote, veiculo);
 
         rota.iniciarEntrega();
