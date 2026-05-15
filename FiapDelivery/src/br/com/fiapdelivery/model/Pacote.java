@@ -1,6 +1,6 @@
 package br.com.fiapride.model;
 
-public class Pacote {
+public class Pacote implements Rastreavel {
 
     private String codigo;
     private double peso;
@@ -57,5 +57,11 @@ public class Pacote {
 
         this.status = novoStatus;
         return true;
+    }
+
+    @Override
+    public void rastrear() {
+        System.out.println("Pacote " + codigo +
+                " rastreado pela " + EMPRESA);
     }
 }

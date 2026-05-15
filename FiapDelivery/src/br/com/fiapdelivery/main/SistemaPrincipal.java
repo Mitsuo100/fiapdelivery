@@ -25,6 +25,8 @@ public class SistemaPrincipal {
 
         veiculo.exibirTipo();
 
+        pacote.rastrear();
+
         Rota rota = new Rota(pacote, veiculo);
 
         rota.iniciarEntrega();
