@@ -12,7 +12,7 @@ public class SistemaPrincipal {
 
         Pacote pacotePadrao = new Pacote();
 
-        boolean atualizado = pacote.atualizarStatus("Em transporte");
+        boolean atualizado = pacote.atualizarStatus("Em transporte!");
 
         System.out.println("Status atualizado: " + atualizado);
         System.out.println("Novo status: " + pacote.getStatus());
